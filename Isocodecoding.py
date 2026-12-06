@@ -11,7 +11,7 @@ def checkkey(key):
 def isogram_encode(inp = True, key = 'missing'):
     input=str(inp)
     key = key.upper()
-    #print('encode', inp,key)
+    #print('encoded', inp,key)
     if checkkey(key) == 1: 
         if input != True and input != False and input != '':
             if (input.isdigit() == True):
